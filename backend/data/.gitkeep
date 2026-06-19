@@ -1,0 +1,3 @@
+Place traffic.csv here (see app/model/train.py docstring for format and source).
+This file is intentionally not committed to the repo - traffic datasets are
+large, and shipping code beats shipping data.

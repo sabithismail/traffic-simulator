@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Trained model artifact (large, regenerate via train.py instead)
+backend/app/model/*.joblib
+
+# Raw dataset (large, see backend/data/.gitkeep for source instructions)
+backend/data/*.csv
+backend/data/*.h5
+
+# Node / frontend
+node_modules/
+dist/
+
+# Editor / OS
+.vscode/
+.DS_Store

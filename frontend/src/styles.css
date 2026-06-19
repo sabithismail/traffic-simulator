@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  color: #f5f0e6;
+}
+
+.legend {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(10, 14, 23, 0.85);
+  border: 1px solid #ffd700;
+  border-radius: 10px;
+  padding: 16px 20px;
+  max-width: 280px;
+  backdrop-filter: blur(4px);
+}
+
+.legend h2 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  color: #ffd700;
+  letter-spacing: 0.02em;
+}
+
+.legend label {
+  display: block;
+  font-size: 0.85rem;
+}
+
+.legend input[type="range"] {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.legend p {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+}
+
+.level-low { color: #3ddc84; }
+.level-medium { color: #f5c542; }
+.level-high { color: #ff4d4d; }
